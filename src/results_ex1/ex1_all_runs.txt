@@ -1,0 +1,362 @@
+# ex1 polynomial multiplication experiments
+
+=== n=1000, threads=1, run=1 ===
+Polynomial multiplication (degree n=1000)
+Threads:                   1
+Initialization time:       0.000027 s
+Serial multiplication:     0.002639 s
+Parallel multiplication:   0.002394 s
+Verification:              OK
+CSV,1000,1,0.000027,0.002639,0.002394,OK
+
+
+=== n=1000, threads=1, run=2 ===
+Polynomial multiplication (degree n=1000)
+Threads:                   1
+Initialization time:       0.000027 s
+Serial multiplication:     0.003107 s
+Parallel multiplication:   0.004040 s
+Verification:              OK
+CSV,1000,1,0.000027,0.003107,0.004040,OK
+
+
+=== n=1000, threads=1, run=3 ===
+Polynomial multiplication (degree n=1000)
+Threads:                   1
+Initialization time:       0.000031 s
+Serial multiplication:     0.003544 s
+Parallel multiplication:   0.003370 s
+Verification:              OK
+CSV,1000,1,0.000031,0.003544,0.003370,OK
+
+
+=== n=1000, threads=2, run=1 ===
+Polynomial multiplication (degree n=1000)
+Threads:                   2
+Initialization time:       0.000028 s
+Serial multiplication:     0.002826 s
+Parallel multiplication:   0.002145 s
+Verification:              OK
+CSV,1000,2,0.000028,0.002826,0.002145,OK
+
+
+=== n=1000, threads=2, run=2 ===
+Polynomial multiplication (degree n=1000)
+Threads:                   2
+Initialization time:       0.000030 s
+Serial multiplication:     0.003712 s
+Parallel multiplication:   0.002806 s
+Verification:              OK
+CSV,1000,2,0.000030,0.003712,0.002806,OK
+
+
+=== n=1000, threads=2, run=3 ===
+Polynomial multiplication (degree n=1000)
+Threads:                   2
+Initialization time:       0.000029 s
+Serial multiplication:     0.003214 s
+Parallel multiplication:   0.002743 s
+Verification:              OK
+CSV,1000,2,0.000029,0.003214,0.002743,OK
+
+
+=== n=1000, threads=4, run=1 ===
+Polynomial multiplication (degree n=1000)
+Threads:                   4
+Initialization time:       0.000027 s
+Serial multiplication:     0.002576 s
+Parallel multiplication:   0.001442 s
+Verification:              OK
+CSV,1000,4,0.000027,0.002576,0.001442,OK
+
+
+=== n=1000, threads=4, run=2 ===
+Polynomial multiplication (degree n=1000)
+Threads:                   4
+Initialization time:       0.000030 s
+Serial multiplication:     0.002926 s
+Parallel multiplication:   0.004338 s
+Verification:              OK
+CSV,1000,4,0.000030,0.002926,0.004338,OK
+
+
+=== n=1000, threads=4, run=3 ===
+Polynomial multiplication (degree n=1000)
+Threads:                   4
+Initialization time:       0.000026 s
+Serial multiplication:     0.002805 s
+Parallel multiplication:   0.001594 s
+Verification:              OK
+CSV,1000,4,0.000026,0.002805,0.001594,OK
+
+
+=== n=1000, threads=8, run=1 ===
+Polynomial multiplication (degree n=1000)
+Threads:                   8
+Initialization time:       0.000034 s
+Serial multiplication:     0.003795 s
+Parallel multiplication:   0.004283 s
+Verification:              OK
+CSV,1000,8,0.000034,0.003795,0.004283,OK
+
+
+=== n=1000, threads=8, run=2 ===
+Polynomial multiplication (degree n=1000)
+Threads:                   8
+Initialization time:       0.000029 s
+Serial multiplication:     0.003674 s
+Parallel multiplication:   0.003583 s
+Verification:              OK
+CSV,1000,8,0.000029,0.003674,0.003583,OK
+
+
+=== n=1000, threads=8, run=3 ===
+Polynomial multiplication (degree n=1000)
+Threads:                   8
+Initialization time:       0.000026 s
+Serial multiplication:     0.003578 s
+Parallel multiplication:   0.010699 s
+Verification:              OK
+CSV,1000,8,0.000026,0.003578,0.010699,OK
+
+
+=== n=10000, threads=1, run=1 ===
+Polynomial multiplication (degree n=10000)
+Threads:                   1
+Initialization time:       0.000350 s
+Serial multiplication:     0.269295 s
+Parallel multiplication:   0.186906 s
+Verification:              OK
+CSV,10000,1,0.000350,0.269295,0.186906,OK
+
+
+=== n=10000, threads=1, run=2 ===
+Polynomial multiplication (degree n=10000)
+Threads:                   1
+Initialization time:       0.000355 s
+Serial multiplication:     0.258315 s
+Parallel multiplication:   0.198708 s
+Verification:              OK
+CSV,10000,1,0.000355,0.258315,0.198708,OK
+
+
+=== n=10000, threads=1, run=3 ===
+Polynomial multiplication (degree n=10000)
+Threads:                   1
+Initialization time:       0.000299 s
+Serial multiplication:     0.262187 s
+Parallel multiplication:   0.187237 s
+Verification:              OK
+CSV,10000,1,0.000299,0.262187,0.187237,OK
+
+
+=== n=10000, threads=2, run=1 ===
+Polynomial multiplication (degree n=10000)
+Threads:                   2
+Initialization time:       0.000292 s
+Serial multiplication:     0.257071 s
+Parallel multiplication:   0.093990 s
+Verification:              OK
+CSV,10000,2,0.000292,0.257071,0.093990,OK
+
+
+=== n=10000, threads=2, run=2 ===
+Polynomial multiplication (degree n=10000)
+Threads:                   2
+Initialization time:       0.000320 s
+Serial multiplication:     0.261742 s
+Parallel multiplication:   0.096272 s
+Verification:              OK
+CSV,10000,2,0.000320,0.261742,0.096272,OK
+
+
+=== n=10000, threads=2, run=3 ===
+Polynomial multiplication (degree n=10000)
+Threads:                   2
+Initialization time:       0.000289 s
+Serial multiplication:     0.261600 s
+Parallel multiplication:   0.110712 s
+Verification:              OK
+CSV,10000,2,0.000289,0.261600,0.110712,OK
+
+
+=== n=10000, threads=4, run=1 ===
+Polynomial multiplication (degree n=10000)
+Threads:                   4
+Initialization time:       0.000291 s
+Serial multiplication:     0.256467 s
+Parallel multiplication:   0.070928 s
+Verification:              OK
+CSV,10000,4,0.000291,0.256467,0.070928,OK
+
+
+=== n=10000, threads=4, run=2 ===
+Polynomial multiplication (degree n=10000)
+Threads:                   4
+Initialization time:       0.000297 s
+Serial multiplication:     0.262658 s
+Parallel multiplication:   0.071128 s
+Verification:              OK
+CSV,10000,4,0.000297,0.262658,0.071128,OK
+
+
+=== n=10000, threads=4, run=3 ===
+Polynomial multiplication (degree n=10000)
+Threads:                   4
+Initialization time:       0.000313 s
+Serial multiplication:     0.257431 s
+Parallel multiplication:   0.071899 s
+Verification:              OK
+CSV,10000,4,0.000313,0.257431,0.071899,OK
+
+
+=== n=10000, threads=8, run=1 ===
+Polynomial multiplication (degree n=10000)
+Threads:                   8
+Initialization time:       0.000296 s
+Serial multiplication:     0.264245 s
+Parallel multiplication:   0.057215 s
+Verification:              OK
+CSV,10000,8,0.000296,0.264245,0.057215,OK
+
+
+=== n=10000, threads=8, run=2 ===
+Polynomial multiplication (degree n=10000)
+Threads:                   8
+Initialization time:       0.000309 s
+Serial multiplication:     0.473244 s
+Parallel multiplication:   0.094760 s
+Verification:              OK
+CSV,10000,8,0.000309,0.473244,0.094760,OK
+
+
+=== n=10000, threads=8, run=3 ===
+Polynomial multiplication (degree n=10000)
+Threads:                   8
+Initialization time:       0.000301 s
+Serial multiplication:     0.283319 s
+Parallel multiplication:   0.059272 s
+Verification:              OK
+CSV,10000,8,0.000301,0.283319,0.059272,OK
+
+
+=== n=100000, threads=1, run=1 ===
+Polynomial multiplication (degree n=100000)
+Threads:                   1
+Initialization time:       0.006708 s
+Serial multiplication:     26.151876 s
+Parallel multiplication:   18.747802 s
+Verification:              OK
+CSV,100000,1,0.006708,26.151876,18.747802,OK
+
+
+=== n=100000, threads=1, run=2 ===
+Polynomial multiplication (degree n=100000)
+Threads:                   1
+Initialization time:       0.003291 s
+Serial multiplication:     25.819684 s
+Parallel multiplication:   19.301604 s
+Verification:              OK
+CSV,100000,1,0.003291,25.819684,19.301604,OK
+
+
+=== n=100000, threads=1, run=3 ===
+Polynomial multiplication (degree n=100000)
+Threads:                   1
+Initialization time:       0.003083 s
+Serial multiplication:     25.828594 s
+Parallel multiplication:   18.937427 s
+Verification:              OK
+CSV,100000,1,0.003083,25.828594,18.937427,OK
+
+
+=== n=100000, threads=2, run=1 ===
+Polynomial multiplication (degree n=100000)
+Threads:                   2
+Initialization time:       0.003440 s
+Serial multiplication:     25.935417 s
+Parallel multiplication:   10.625781 s
+Verification:              OK
+CSV,100000,2,0.003440,25.935417,10.625781,OK
+
+
+=== n=100000, threads=2, run=2 ===
+Polynomial multiplication (degree n=100000)
+Threads:                   2
+Initialization time:       0.003222 s
+Serial multiplication:     26.291542 s
+Parallel multiplication:   10.029916 s
+Verification:              OK
+CSV,100000,2,0.003222,26.291542,10.029916,OK
+
+
+=== n=100000, threads=2, run=3 ===
+Polynomial multiplication (degree n=100000)
+Threads:                   2
+Initialization time:       0.003502 s
+Serial multiplication:     26.047486 s
+Parallel multiplication:   10.160029 s
+Verification:              OK
+CSV,100000,2,0.003502,26.047486,10.160029,OK
+
+
+=== n=100000, threads=4, run=1 ===
+Polynomial multiplication (degree n=100000)
+Threads:                   4
+Initialization time:       0.003444 s
+Serial multiplication:     26.166384 s
+Parallel multiplication:   8.270579 s
+Verification:              OK
+CSV,100000,4,0.003444,26.166384,8.270579,OK
+
+
+=== n=100000, threads=4, run=2 ===
+Polynomial multiplication (degree n=100000)
+Threads:                   4
+Initialization time:       0.003198 s
+Serial multiplication:     26.170740 s
+Parallel multiplication:   8.447698 s
+Verification:              OK
+CSV,100000,4,0.003198,26.170740,8.447698,OK
+
+
+=== n=100000, threads=4, run=3 ===
+Polynomial multiplication (degree n=100000)
+Threads:                   4
+Initialization time:       0.003156 s
+Serial multiplication:     26.145049 s
+Parallel multiplication:   8.411611 s
+Verification:              OK
+CSV,100000,4,0.003156,26.145049,8.411611,OK
+
+
+=== n=100000, threads=8, run=1 ===
+Polynomial multiplication (degree n=100000)
+Threads:                   8
+Initialization time:       0.003277 s
+Serial multiplication:     25.984233 s
+Parallel multiplication:   5.747530 s
+Verification:              OK
+CSV,100000,8,0.003277,25.984233,5.747530,OK
+
+
+=== n=100000, threads=8, run=2 ===
+Polynomial multiplication (degree n=100000)
+Threads:                   8
+Initialization time:       0.003116 s
+Serial multiplication:     26.138811 s
+Parallel multiplication:   5.663866 s
+Verification:              OK
+CSV,100000,8,0.003116,26.138811,5.663866,OK
+
+
+=== n=100000, threads=8, run=3 ===
+Polynomial multiplication (degree n=100000)
+Threads:                   8
+Initialization time:       0.003269 s
+Serial multiplication:     25.823671 s
+Parallel multiplication:   5.746676 s
+Verification:              OK
+CSV,100000,8,0.003269,25.823671,5.746676,OK
+
+
