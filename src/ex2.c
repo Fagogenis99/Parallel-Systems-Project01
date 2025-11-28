@@ -3,6 +3,7 @@
   -read-write locks
   -atomic instryctions
   usage: ./ex2 threads iterations method*/
+#define _XOPEN_SOURCE 700
 #include <stdio.h>
 #include <stdlib.h>
 #include <pthread.h>
@@ -16,7 +17,9 @@ long long reps = 0; //shorter for iterations
 long long counter = 0; 
 
 pthread_mutex_t mutex;
-//__pthread_rwlock_arch_t rwlock;
+pthread_rwlock_t rwlock;
+
+
 
 typedef enum{
     MUTEX = 0,
@@ -25,12 +28,12 @@ typedef enum{
 } method_t;
 
 method_t method; //choose method each time
-const char *names = NULL; //string as given in command line
+const char *name = NULL; //string as given in command line
 
 //function prototypes
 double GetTime(void); //to get time
 int verify_results(void); //verification of same results
-void* Thread_wotk(void* rank); //thread function
+void* Thread_work(void* rank); //thread function
 
 int main(int argc, char *argv[]){
     if(argc != 4){ //error handling
@@ -38,9 +41,10 @@ int main(int argc, char *argv[]){
         exit(-1);
     }
 
+    long long thread;
     thread_count = strtol(argv[1], NULL, 10);
     reps = strtol(argv[2], NULL, 10);
-    method = argv[3];
+    name = argv[3];
     double start, end;
 
     if(thread_count <= 0 || reps <= 0){
@@ -48,11 +52,11 @@ int main(int argc, char *argv[]){
         exit(-1);
     }
 
-    if(strcmp(method, "mutex") == 0)
+    if(strcmp(name, "mutex") == 0)
         method = MUTEX;
-    else if(strcmp(method, "rwlock") == 0)
+    else if(strcmp(name, "rwlock") == 0)
         method = RWLOCK;
-    else if(strcmp(method, "atomic") == 0)
+    else if(strcmp(name, "atomic") == 0)
         method = ATOMIC;
     else{
         perror("error! You have typed an unknown method\n");
@@ -65,17 +69,75 @@ int main(int argc, char *argv[]){
         exit(-1);
     }
 
-    
     start = GetTime();
-
     counter = 0; //initializing the shared variable
 
+    if(method == MUTEX){
+        int m = pthread_mutex_init(&mutex, NULL);
+        if(m != 0){
+            perror("mutex initialization failed\n");
+            free(thread_handles);
+            exit(-1);
+        }
+    }
+    else if(method == RWLOCK){
+        int rw = pthread_rwlock_init(&rwlock, NULL);
+        if(rw != 0){
+            perror("read-write lock initialization has failed\n");
+            free(thread_handles);
+            exit(-1);
+        }
+    }
     //atomic needs no initialization excpept counter = 0
+    end = GetTime();
+    double init_time = end - start;
 
+    //exec time
+    start = GetTime();
 
+    for(thread = 0; thread < thread_count; thread++)
+        pthread_create(&thread_handles[thread], NULL, Thread_work, (void*) thread);
+    
+    //printf("Hello from the main thread\n"); 
 
+    for(thread = 0; thread < thread_count; thread++)
+        pthread_join(thread_handles[thread], NULL);
+    
+    end = GetTime();
 
-    return 0;
+    double exec_time = end - start;
+
+    if(method == MUTEX)
+        pthread_mutex_destroy(&mutex);
+    else if(method == RWLOCK)
+        pthread_rwlock_destroy(&rwlock);
+    
+    int ok = verify_results();
+
+    long long num = thread_count * reps; //num of expected increments
+    printf("exercise 1.2 - shared variable (counter) addition\n");
+    printf("Threads:                %lld\n", thread_count);
+    printf("Iterattions per thread: %lld\n", reps);
+    printf("Method used:            %s\n", name);
+    printf("Initialization time:    %f\n", init_time);
+    printf("Execution time:         %f\n", exec_time);
+    printf("Counter Final:          %lld\n", counter);
+    printf("Expected number(num):   %lld\n", num);
+    printf("Verification:           %s\n", ok ? "OK" : "FAIL");
+
+    //for csv parsing
+    printf("CSV, %lld, %lld, %s, %f, %f, %s\n",
+           thread_count,
+           reps,
+           name,
+           init_time,
+           exec_time,
+           ok ? "OK" : "FAIL");
+
+    free(thread_handles);
+
+    return ok ? EXIT_SUCCESS : EXIT_FAILURE;
+    //return 0;
 }
 
 //function implementations

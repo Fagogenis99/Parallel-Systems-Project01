@@ -1,0 +1,3152 @@
+# ex2 shared variable (counter) experiments
+
+=== threads=1, iterations=1000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.000250
+Counter Final:          1000
+Expected number(num):   1000
+Verification:           OK
+CSV, 1, 1000, mutex, 0.000000, 0.000250, OK
+
+
+=== threads=1, iterations=1000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.000191
+Counter Final:          1000
+Expected number(num):   1000
+Verification:           OK
+CSV, 1, 1000, mutex, 0.000000, 0.000191, OK
+
+
+=== threads=1, iterations=1000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.000239
+Counter Final:          1000
+Expected number(num):   1000
+Verification:           OK
+CSV, 1, 1000, mutex, 0.000000, 0.000239, OK
+
+
+=== threads=1, iterations=1000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         0.000213
+Counter Final:          1000
+Expected number(num):   1000
+Verification:           OK
+CSV, 1, 1000, rwlock, 0.000004, 0.000213, OK
+
+
+=== threads=1, iterations=1000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.000329
+Counter Final:          1000
+Expected number(num):   1000
+Verification:           OK
+CSV, 1, 1000, rwlock, 0.000003, 0.000329, OK
+
+
+=== threads=1, iterations=1000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         0.000340
+Counter Final:          1000
+Expected number(num):   1000
+Verification:           OK
+CSV, 1, 1000, rwlock, 0.000004, 0.000340, OK
+
+
+=== threads=1, iterations=1000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000268
+Counter Final:          1000
+Expected number(num):   1000
+Verification:           OK
+CSV, 1, 1000, atomic, 0.000000, 0.000268, OK
+
+
+=== threads=1, iterations=1000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000441
+Counter Final:          1000
+Expected number(num):   1000
+Verification:           OK
+CSV, 1, 1000, atomic, 0.000000, 0.000441, OK
+
+
+=== threads=1, iterations=1000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000594
+Counter Final:          1000
+Expected number(num):   1000
+Verification:           OK
+CSV, 1, 1000, atomic, 0.000000, 0.000594, OK
+
+
+=== threads=1, iterations=10000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.000952
+Counter Final:          10000
+Expected number(num):   10000
+Verification:           OK
+CSV, 1, 10000, mutex, 0.000000, 0.000952, OK
+
+
+=== threads=1, iterations=10000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.000431
+Counter Final:          10000
+Expected number(num):   10000
+Verification:           OK
+CSV, 1, 10000, mutex, 0.000000, 0.000431, OK
+
+
+=== threads=1, iterations=10000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.000356
+Counter Final:          10000
+Expected number(num):   10000
+Verification:           OK
+CSV, 1, 10000, mutex, 0.000000, 0.000356, OK
+
+
+=== threads=1, iterations=10000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000
+Method used:            rwlock
+Initialization time:    0.000005
+Execution time:         0.001147
+Counter Final:          10000
+Expected number(num):   10000
+Verification:           OK
+CSV, 1, 10000, rwlock, 0.000005, 0.001147, OK
+
+
+=== threads=1, iterations=10000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.000476
+Counter Final:          10000
+Expected number(num):   10000
+Verification:           OK
+CSV, 1, 10000, rwlock, 0.000003, 0.000476, OK
+
+
+=== threads=1, iterations=10000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000
+Method used:            rwlock
+Initialization time:    0.000052
+Execution time:         0.000411
+Counter Final:          10000
+Expected number(num):   10000
+Verification:           OK
+CSV, 1, 10000, rwlock, 0.000052, 0.000411, OK
+
+
+=== threads=1, iterations=10000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000254
+Counter Final:          10000
+Expected number(num):   10000
+Verification:           OK
+CSV, 1, 10000, atomic, 0.000000, 0.000254, OK
+
+
+=== threads=1, iterations=10000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000292
+Counter Final:          10000
+Expected number(num):   10000
+Verification:           OK
+CSV, 1, 10000, atomic, 0.000000, 0.000292, OK
+
+
+=== threads=1, iterations=10000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000377
+Counter Final:          10000
+Expected number(num):   10000
+Verification:           OK
+CSV, 1, 10000, atomic, 0.000000, 0.000377, OK
+
+
+=== threads=1, iterations=100000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 100000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.001402
+Counter Final:          100000
+Expected number(num):   100000
+Verification:           OK
+CSV, 1, 100000, mutex, 0.000000, 0.001402, OK
+
+
+=== threads=1, iterations=100000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 100000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.001390
+Counter Final:          100000
+Expected number(num):   100000
+Verification:           OK
+CSV, 1, 100000, mutex, 0.000000, 0.001390, OK
+
+
+=== threads=1, iterations=100000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 100000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.001172
+Counter Final:          100000
+Expected number(num):   100000
+Verification:           OK
+CSV, 1, 100000, mutex, 0.000000, 0.001172, OK
+
+
+=== threads=1, iterations=100000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 100000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         0.001772
+Counter Final:          100000
+Expected number(num):   100000
+Verification:           OK
+CSV, 1, 100000, rwlock, 0.000004, 0.001772, OK
+
+
+=== threads=1, iterations=100000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 100000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         0.002187
+Counter Final:          100000
+Expected number(num):   100000
+Verification:           OK
+CSV, 1, 100000, rwlock, 0.000004, 0.002187, OK
+
+
+=== threads=1, iterations=100000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 100000
+Method used:            rwlock
+Initialization time:    0.000005
+Execution time:         0.001939
+Counter Final:          100000
+Expected number(num):   100000
+Verification:           OK
+CSV, 1, 100000, rwlock, 0.000005, 0.001939, OK
+
+
+=== threads=1, iterations=100000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 100000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000912
+Counter Final:          100000
+Expected number(num):   100000
+Verification:           OK
+CSV, 1, 100000, atomic, 0.000000, 0.000912, OK
+
+
+=== threads=1, iterations=100000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 100000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000711
+Counter Final:          100000
+Expected number(num):   100000
+Verification:           OK
+CSV, 1, 100000, atomic, 0.000000, 0.000711, OK
+
+
+=== threads=1, iterations=100000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 100000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.001867
+Counter Final:          100000
+Expected number(num):   100000
+Verification:           OK
+CSV, 1, 100000, atomic, 0.000000, 0.001867, OK
+
+
+=== threads=1, iterations=1000000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000000
+Method used:            mutex
+Initialization time:    0.000001
+Execution time:         0.010771
+Counter Final:          1000000
+Expected number(num):   1000000
+Verification:           OK
+CSV, 1, 1000000, mutex, 0.000001, 0.010771, OK
+
+
+=== threads=1, iterations=1000000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000000
+Method used:            mutex
+Initialization time:    0.000001
+Execution time:         0.010609
+Counter Final:          1000000
+Expected number(num):   1000000
+Verification:           OK
+CSV, 1, 1000000, mutex, 0.000001, 0.010609, OK
+
+
+=== threads=1, iterations=1000000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.010334
+Counter Final:          1000000
+Expected number(num):   1000000
+Verification:           OK
+CSV, 1, 1000000, mutex, 0.000000, 0.010334, OK
+
+
+=== threads=1, iterations=1000000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.015379
+Counter Final:          1000000
+Expected number(num):   1000000
+Verification:           OK
+CSV, 1, 1000000, rwlock, 0.000003, 0.015379, OK
+
+
+=== threads=1, iterations=1000000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.015473
+Counter Final:          1000000
+Expected number(num):   1000000
+Verification:           OK
+CSV, 1, 1000000, rwlock, 0.000003, 0.015473, OK
+
+
+=== threads=1, iterations=1000000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         0.015806
+Counter Final:          1000000
+Expected number(num):   1000000
+Verification:           OK
+CSV, 1, 1000000, rwlock, 0.000004, 0.015806, OK
+
+
+=== threads=1, iterations=1000000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.005105
+Counter Final:          1000000
+Expected number(num):   1000000
+Verification:           OK
+CSV, 1, 1000000, atomic, 0.000000, 0.005105, OK
+
+
+=== threads=1, iterations=1000000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.005059
+Counter Final:          1000000
+Expected number(num):   1000000
+Verification:           OK
+CSV, 1, 1000000, atomic, 0.000000, 0.005059, OK
+
+
+=== threads=1, iterations=1000000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 1000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.005130
+Counter Final:          1000000
+Expected number(num):   1000000
+Verification:           OK
+CSV, 1, 1000000, atomic, 0.000000, 0.005130, OK
+
+
+=== threads=1, iterations=10000000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.099862
+Counter Final:          10000000
+Expected number(num):   10000000
+Verification:           OK
+CSV, 1, 10000000, mutex, 0.000000, 0.099862, OK
+
+
+=== threads=1, iterations=10000000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.102432
+Counter Final:          10000000
+Expected number(num):   10000000
+Verification:           OK
+CSV, 1, 10000000, mutex, 0.000000, 0.102432, OK
+
+
+=== threads=1, iterations=10000000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.100544
+Counter Final:          10000000
+Expected number(num):   10000000
+Verification:           OK
+CSV, 1, 10000000, mutex, 0.000000, 0.100544, OK
+
+
+=== threads=1, iterations=10000000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.154110
+Counter Final:          10000000
+Expected number(num):   10000000
+Verification:           OK
+CSV, 1, 10000000, rwlock, 0.000003, 0.154110, OK
+
+
+=== threads=1, iterations=10000000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.155486
+Counter Final:          10000000
+Expected number(num):   10000000
+Verification:           OK
+CSV, 1, 10000000, rwlock, 0.000003, 0.155486, OK
+
+
+=== threads=1, iterations=10000000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.156774
+Counter Final:          10000000
+Expected number(num):   10000000
+Verification:           OK
+CSV, 1, 10000000, rwlock, 0.000003, 0.156774, OK
+
+
+=== threads=1, iterations=10000000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.047524
+Counter Final:          10000000
+Expected number(num):   10000000
+Verification:           OK
+CSV, 1, 10000000, atomic, 0.000000, 0.047524, OK
+
+
+=== threads=1, iterations=10000000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000000
+Method used:            atomic
+Initialization time:    0.000001
+Execution time:         0.048590
+Counter Final:          10000000
+Expected number(num):   10000000
+Verification:           OK
+CSV, 1, 10000000, atomic, 0.000001, 0.048590, OK
+
+
+=== threads=1, iterations=10000000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                1
+Iterattions per thread: 10000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.048063
+Counter Final:          10000000
+Expected number(num):   10000000
+Verification:           OK
+CSV, 1, 10000000, atomic, 0.000000, 0.048063, OK
+
+
+=== threads=2, iterations=1000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.000456
+Counter Final:          2000
+Expected number(num):   2000
+Verification:           OK
+CSV, 2, 1000, mutex, 0.000000, 0.000456, OK
+
+
+=== threads=2, iterations=1000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000
+Method used:            mutex
+Initialization time:    0.000001
+Execution time:         0.000279
+Counter Final:          2000
+Expected number(num):   2000
+Verification:           OK
+CSV, 2, 1000, mutex, 0.000001, 0.000279, OK
+
+
+=== threads=2, iterations=1000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.000255
+Counter Final:          2000
+Expected number(num):   2000
+Verification:           OK
+CSV, 2, 1000, mutex, 0.000000, 0.000255, OK
+
+
+=== threads=2, iterations=1000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.000328
+Counter Final:          2000
+Expected number(num):   2000
+Verification:           OK
+CSV, 2, 1000, rwlock, 0.000003, 0.000328, OK
+
+
+=== threads=2, iterations=1000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000
+Method used:            rwlock
+Initialization time:    0.000005
+Execution time:         0.000389
+Counter Final:          2000
+Expected number(num):   2000
+Verification:           OK
+CSV, 2, 1000, rwlock, 0.000005, 0.000389, OK
+
+
+=== threads=2, iterations=1000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.000360
+Counter Final:          2000
+Expected number(num):   2000
+Verification:           OK
+CSV, 2, 1000, rwlock, 0.000003, 0.000360, OK
+
+
+=== threads=2, iterations=1000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000369
+Counter Final:          2000
+Expected number(num):   2000
+Verification:           OK
+CSV, 2, 1000, atomic, 0.000000, 0.000369, OK
+
+
+=== threads=2, iterations=1000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000316
+Counter Final:          2000
+Expected number(num):   2000
+Verification:           OK
+CSV, 2, 1000, atomic, 0.000000, 0.000316, OK
+
+
+=== threads=2, iterations=1000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000368
+Counter Final:          2000
+Expected number(num):   2000
+Verification:           OK
+CSV, 2, 1000, atomic, 0.000000, 0.000368, OK
+
+
+=== threads=2, iterations=10000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.000427
+Counter Final:          20000
+Expected number(num):   20000
+Verification:           OK
+CSV, 2, 10000, mutex, 0.000000, 0.000427, OK
+
+
+=== threads=2, iterations=10000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.000447
+Counter Final:          20000
+Expected number(num):   20000
+Verification:           OK
+CSV, 2, 10000, mutex, 0.000000, 0.000447, OK
+
+
+=== threads=2, iterations=10000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.000425
+Counter Final:          20000
+Expected number(num):   20000
+Verification:           OK
+CSV, 2, 10000, mutex, 0.000000, 0.000425, OK
+
+
+=== threads=2, iterations=10000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         0.000989
+Counter Final:          20000
+Expected number(num):   20000
+Verification:           OK
+CSV, 2, 10000, rwlock, 0.000004, 0.000989, OK
+
+
+=== threads=2, iterations=10000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000
+Method used:            rwlock
+Initialization time:    0.000005
+Execution time:         0.000805
+Counter Final:          20000
+Expected number(num):   20000
+Verification:           OK
+CSV, 2, 10000, rwlock, 0.000005, 0.000805, OK
+
+
+=== threads=2, iterations=10000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         0.001388
+Counter Final:          20000
+Expected number(num):   20000
+Verification:           OK
+CSV, 2, 10000, rwlock, 0.000004, 0.001388, OK
+
+
+=== threads=2, iterations=10000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000408
+Counter Final:          20000
+Expected number(num):   20000
+Verification:           OK
+CSV, 2, 10000, atomic, 0.000000, 0.000408, OK
+
+
+=== threads=2, iterations=10000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000389
+Counter Final:          20000
+Expected number(num):   20000
+Verification:           OK
+CSV, 2, 10000, atomic, 0.000000, 0.000389, OK
+
+
+=== threads=2, iterations=10000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000395
+Counter Final:          20000
+Expected number(num):   20000
+Verification:           OK
+CSV, 2, 10000, atomic, 0.000000, 0.000395, OK
+
+
+=== threads=2, iterations=100000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 100000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.004966
+Counter Final:          200000
+Expected number(num):   200000
+Verification:           OK
+CSV, 2, 100000, mutex, 0.000000, 0.004966, OK
+
+
+=== threads=2, iterations=100000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 100000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.004567
+Counter Final:          200000
+Expected number(num):   200000
+Verification:           OK
+CSV, 2, 100000, mutex, 0.000000, 0.004567, OK
+
+
+=== threads=2, iterations=100000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 100000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.005524
+Counter Final:          200000
+Expected number(num):   200000
+Verification:           OK
+CSV, 2, 100000, mutex, 0.000000, 0.005524, OK
+
+
+=== threads=2, iterations=100000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 100000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.008796
+Counter Final:          200000
+Expected number(num):   200000
+Verification:           OK
+CSV, 2, 100000, rwlock, 0.000003, 0.008796, OK
+
+
+=== threads=2, iterations=100000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 100000
+Method used:            rwlock
+Initialization time:    0.000005
+Execution time:         0.010808
+Counter Final:          200000
+Expected number(num):   200000
+Verification:           OK
+CSV, 2, 100000, rwlock, 0.000005, 0.010808, OK
+
+
+=== threads=2, iterations=100000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 100000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         0.011137
+Counter Final:          200000
+Expected number(num):   200000
+Verification:           OK
+CSV, 2, 100000, rwlock, 0.000004, 0.011137, OK
+
+
+=== threads=2, iterations=100000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 100000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.001935
+Counter Final:          200000
+Expected number(num):   200000
+Verification:           OK
+CSV, 2, 100000, atomic, 0.000000, 0.001935, OK
+
+
+=== threads=2, iterations=100000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 100000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.002351
+Counter Final:          200000
+Expected number(num):   200000
+Verification:           OK
+CSV, 2, 100000, atomic, 0.000000, 0.002351, OK
+
+
+=== threads=2, iterations=100000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 100000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.001798
+Counter Final:          200000
+Expected number(num):   200000
+Verification:           OK
+CSV, 2, 100000, atomic, 0.000000, 0.001798, OK
+
+
+=== threads=2, iterations=1000000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.067734
+Counter Final:          2000000
+Expected number(num):   2000000
+Verification:           OK
+CSV, 2, 1000000, mutex, 0.000000, 0.067734, OK
+
+
+=== threads=2, iterations=1000000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000000
+Method used:            mutex
+Initialization time:    0.000001
+Execution time:         0.061825
+Counter Final:          2000000
+Expected number(num):   2000000
+Verification:           OK
+CSV, 2, 1000000, mutex, 0.000001, 0.061825, OK
+
+
+=== threads=2, iterations=1000000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.043962
+Counter Final:          2000000
+Expected number(num):   2000000
+Verification:           OK
+CSV, 2, 1000000, mutex, 0.000000, 0.043962, OK
+
+
+=== threads=2, iterations=1000000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.124432
+Counter Final:          2000000
+Expected number(num):   2000000
+Verification:           OK
+CSV, 2, 1000000, rwlock, 0.000003, 0.124432, OK
+
+
+=== threads=2, iterations=1000000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.121089
+Counter Final:          2000000
+Expected number(num):   2000000
+Verification:           OK
+CSV, 2, 1000000, rwlock, 0.000003, 0.121089, OK
+
+
+=== threads=2, iterations=1000000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.117277
+Counter Final:          2000000
+Expected number(num):   2000000
+Verification:           OK
+CSV, 2, 1000000, rwlock, 0.000003, 0.117277, OK
+
+
+=== threads=2, iterations=1000000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.018649
+Counter Final:          2000000
+Expected number(num):   2000000
+Verification:           OK
+CSV, 2, 1000000, atomic, 0.000000, 0.018649, OK
+
+
+=== threads=2, iterations=1000000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.018881
+Counter Final:          2000000
+Expected number(num):   2000000
+Verification:           OK
+CSV, 2, 1000000, atomic, 0.000000, 0.018881, OK
+
+
+=== threads=2, iterations=1000000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 1000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.027730
+Counter Final:          2000000
+Expected number(num):   2000000
+Verification:           OK
+CSV, 2, 1000000, atomic, 0.000000, 0.027730, OK
+
+
+=== threads=2, iterations=10000000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.874148
+Counter Final:          20000000
+Expected number(num):   20000000
+Verification:           OK
+CSV, 2, 10000000, mutex, 0.000000, 0.874148, OK
+
+
+=== threads=2, iterations=10000000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000000
+Method used:            mutex
+Initialization time:    0.000001
+Execution time:         0.470783
+Counter Final:          20000000
+Expected number(num):   20000000
+Verification:           OK
+CSV, 2, 10000000, mutex, 0.000001, 0.470783, OK
+
+
+=== threads=2, iterations=10000000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000000
+Method used:            mutex
+Initialization time:    0.000001
+Execution time:         0.534148
+Counter Final:          20000000
+Expected number(num):   20000000
+Verification:           OK
+CSV, 2, 10000000, mutex, 0.000001, 0.534148, OK
+
+
+=== threads=2, iterations=10000000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         1.075274
+Counter Final:          20000000
+Expected number(num):   20000000
+Verification:           OK
+CSV, 2, 10000000, rwlock, 0.000003, 1.075274, OK
+
+
+=== threads=2, iterations=10000000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         1.189270
+Counter Final:          20000000
+Expected number(num):   20000000
+Verification:           OK
+CSV, 2, 10000000, rwlock, 0.000003, 1.189270, OK
+
+
+=== threads=2, iterations=10000000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         1.222076
+Counter Final:          20000000
+Expected number(num):   20000000
+Verification:           OK
+CSV, 2, 10000000, rwlock, 0.000003, 1.222076, OK
+
+
+=== threads=2, iterations=10000000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.221903
+Counter Final:          20000000
+Expected number(num):   20000000
+Verification:           OK
+CSV, 2, 10000000, atomic, 0.000000, 0.221903, OK
+
+
+=== threads=2, iterations=10000000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000000
+Method used:            atomic
+Initialization time:    0.000001
+Execution time:         0.229388
+Counter Final:          20000000
+Expected number(num):   20000000
+Verification:           OK
+CSV, 2, 10000000, atomic, 0.000001, 0.229388, OK
+
+
+=== threads=2, iterations=10000000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                2
+Iterattions per thread: 10000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.209815
+Counter Final:          20000000
+Expected number(num):   20000000
+Verification:           OK
+CSV, 2, 10000000, atomic, 0.000000, 0.209815, OK
+
+
+=== threads=4, iterations=1000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.000431
+Counter Final:          4000
+Expected number(num):   4000
+Verification:           OK
+CSV, 4, 1000, mutex, 0.000000, 0.000431, OK
+
+
+=== threads=4, iterations=1000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.000634
+Counter Final:          4000
+Expected number(num):   4000
+Verification:           OK
+CSV, 4, 1000, mutex, 0.000000, 0.000634, OK
+
+
+=== threads=4, iterations=1000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.000634
+Counter Final:          4000
+Expected number(num):   4000
+Verification:           OK
+CSV, 4, 1000, mutex, 0.000000, 0.000634, OK
+
+
+=== threads=4, iterations=1000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000
+Method used:            rwlock
+Initialization time:    0.000006
+Execution time:         0.001230
+Counter Final:          4000
+Expected number(num):   4000
+Verification:           OK
+CSV, 4, 1000, rwlock, 0.000006, 0.001230, OK
+
+
+=== threads=4, iterations=1000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         0.000492
+Counter Final:          4000
+Expected number(num):   4000
+Verification:           OK
+CSV, 4, 1000, rwlock, 0.000004, 0.000492, OK
+
+
+=== threads=4, iterations=1000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.000496
+Counter Final:          4000
+Expected number(num):   4000
+Verification:           OK
+CSV, 4, 1000, rwlock, 0.000003, 0.000496, OK
+
+
+=== threads=4, iterations=1000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000654
+Counter Final:          4000
+Expected number(num):   4000
+Verification:           OK
+CSV, 4, 1000, atomic, 0.000000, 0.000654, OK
+
+
+=== threads=4, iterations=1000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000811
+Counter Final:          4000
+Expected number(num):   4000
+Verification:           OK
+CSV, 4, 1000, atomic, 0.000000, 0.000811, OK
+
+
+=== threads=4, iterations=1000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000642
+Counter Final:          4000
+Expected number(num):   4000
+Verification:           OK
+CSV, 4, 1000, atomic, 0.000000, 0.000642, OK
+
+
+=== threads=4, iterations=10000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000
+Method used:            mutex
+Initialization time:    0.000001
+Execution time:         0.001308
+Counter Final:          40000
+Expected number(num):   40000
+Verification:           OK
+CSV, 4, 10000, mutex, 0.000001, 0.001308, OK
+
+
+=== threads=4, iterations=10000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.001325
+Counter Final:          40000
+Expected number(num):   40000
+Verification:           OK
+CSV, 4, 10000, mutex, 0.000000, 0.001325, OK
+
+
+=== threads=4, iterations=10000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.001025
+Counter Final:          40000
+Expected number(num):   40000
+Verification:           OK
+CSV, 4, 10000, mutex, 0.000000, 0.001025, OK
+
+
+=== threads=4, iterations=10000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.001762
+Counter Final:          40000
+Expected number(num):   40000
+Verification:           OK
+CSV, 4, 10000, rwlock, 0.000003, 0.001762, OK
+
+
+=== threads=4, iterations=10000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.001788
+Counter Final:          40000
+Expected number(num):   40000
+Verification:           OK
+CSV, 4, 10000, rwlock, 0.000003, 0.001788, OK
+
+
+=== threads=4, iterations=10000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.002042
+Counter Final:          40000
+Expected number(num):   40000
+Verification:           OK
+CSV, 4, 10000, rwlock, 0.000003, 0.002042, OK
+
+
+=== threads=4, iterations=10000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000548
+Counter Final:          40000
+Expected number(num):   40000
+Verification:           OK
+CSV, 4, 10000, atomic, 0.000000, 0.000548, OK
+
+
+=== threads=4, iterations=10000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000772
+Counter Final:          40000
+Expected number(num):   40000
+Verification:           OK
+CSV, 4, 10000, atomic, 0.000000, 0.000772, OK
+
+
+=== threads=4, iterations=10000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000
+Method used:            atomic
+Initialization time:    0.000001
+Execution time:         0.000730
+Counter Final:          40000
+Expected number(num):   40000
+Verification:           OK
+CSV, 4, 10000, atomic, 0.000001, 0.000730, OK
+
+
+=== threads=4, iterations=100000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 100000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.012520
+Counter Final:          400000
+Expected number(num):   400000
+Verification:           OK
+CSV, 4, 100000, mutex, 0.000000, 0.012520, OK
+
+
+=== threads=4, iterations=100000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 100000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.012571
+Counter Final:          400000
+Expected number(num):   400000
+Verification:           OK
+CSV, 4, 100000, mutex, 0.000000, 0.012571, OK
+
+
+=== threads=4, iterations=100000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 100000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.012294
+Counter Final:          400000
+Expected number(num):   400000
+Verification:           OK
+CSV, 4, 100000, mutex, 0.000000, 0.012294, OK
+
+
+=== threads=4, iterations=100000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 100000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.021455
+Counter Final:          400000
+Expected number(num):   400000
+Verification:           OK
+CSV, 4, 100000, rwlock, 0.000003, 0.021455, OK
+
+
+=== threads=4, iterations=100000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 100000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         0.021105
+Counter Final:          400000
+Expected number(num):   400000
+Verification:           OK
+CSV, 4, 100000, rwlock, 0.000004, 0.021105, OK
+
+
+=== threads=4, iterations=100000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 100000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         0.022675
+Counter Final:          400000
+Expected number(num):   400000
+Verification:           OK
+CSV, 4, 100000, rwlock, 0.000004, 0.022675, OK
+
+
+=== threads=4, iterations=100000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 100000
+Method used:            atomic
+Initialization time:    0.000001
+Execution time:         0.006714
+Counter Final:          400000
+Expected number(num):   400000
+Verification:           OK
+CSV, 4, 100000, atomic, 0.000001, 0.006714, OK
+
+
+=== threads=4, iterations=100000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 100000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.006406
+Counter Final:          400000
+Expected number(num):   400000
+Verification:           OK
+CSV, 4, 100000, atomic, 0.000000, 0.006406, OK
+
+
+=== threads=4, iterations=100000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 100000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.005589
+Counter Final:          400000
+Expected number(num):   400000
+Verification:           OK
+CSV, 4, 100000, atomic, 0.000000, 0.005589, OK
+
+
+=== threads=4, iterations=1000000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.145339
+Counter Final:          4000000
+Expected number(num):   4000000
+Verification:           OK
+CSV, 4, 1000000, mutex, 0.000000, 0.145339, OK
+
+
+=== threads=4, iterations=1000000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.138804
+Counter Final:          4000000
+Expected number(num):   4000000
+Verification:           OK
+CSV, 4, 1000000, mutex, 0.000000, 0.138804, OK
+
+
+=== threads=4, iterations=1000000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.135920
+Counter Final:          4000000
+Expected number(num):   4000000
+Verification:           OK
+CSV, 4, 1000000, mutex, 0.000000, 0.135920, OK
+
+
+=== threads=4, iterations=1000000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.222254
+Counter Final:          4000000
+Expected number(num):   4000000
+Verification:           OK
+CSV, 4, 1000000, rwlock, 0.000003, 0.222254, OK
+
+
+=== threads=4, iterations=1000000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.229028
+Counter Final:          4000000
+Expected number(num):   4000000
+Verification:           OK
+CSV, 4, 1000000, rwlock, 0.000003, 0.229028, OK
+
+
+=== threads=4, iterations=1000000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.230022
+Counter Final:          4000000
+Expected number(num):   4000000
+Verification:           OK
+CSV, 4, 1000000, rwlock, 0.000003, 0.230022, OK
+
+
+=== threads=4, iterations=1000000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000000
+Method used:            atomic
+Initialization time:    0.000001
+Execution time:         0.068849
+Counter Final:          4000000
+Expected number(num):   4000000
+Verification:           OK
+CSV, 4, 1000000, atomic, 0.000001, 0.068849, OK
+
+
+=== threads=4, iterations=1000000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.050456
+Counter Final:          4000000
+Expected number(num):   4000000
+Verification:           OK
+CSV, 4, 1000000, atomic, 0.000000, 0.050456, OK
+
+
+=== threads=4, iterations=1000000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 1000000
+Method used:            atomic
+Initialization time:    0.000001
+Execution time:         0.047173
+Counter Final:          4000000
+Expected number(num):   4000000
+Verification:           OK
+CSV, 4, 1000000, atomic, 0.000001, 0.047173, OK
+
+
+=== threads=4, iterations=10000000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         1.411559
+Counter Final:          40000000
+Expected number(num):   40000000
+Verification:           OK
+CSV, 4, 10000000, mutex, 0.000000, 1.411559, OK
+
+
+=== threads=4, iterations=10000000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         1.401078
+Counter Final:          40000000
+Expected number(num):   40000000
+Verification:           OK
+CSV, 4, 10000000, mutex, 0.000000, 1.401078, OK
+
+
+=== threads=4, iterations=10000000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         1.501571
+Counter Final:          40000000
+Expected number(num):   40000000
+Verification:           OK
+CSV, 4, 10000000, mutex, 0.000000, 1.501571, OK
+
+
+=== threads=4, iterations=10000000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         2.488824
+Counter Final:          40000000
+Expected number(num):   40000000
+Verification:           OK
+CSV, 4, 10000000, rwlock, 0.000003, 2.488824, OK
+
+
+=== threads=4, iterations=10000000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         2.460661
+Counter Final:          40000000
+Expected number(num):   40000000
+Verification:           OK
+CSV, 4, 10000000, rwlock, 0.000004, 2.460661, OK
+
+
+=== threads=4, iterations=10000000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         2.450832
+Counter Final:          40000000
+Expected number(num):   40000000
+Verification:           OK
+CSV, 4, 10000000, rwlock, 0.000003, 2.450832, OK
+
+
+=== threads=4, iterations=10000000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.562033
+Counter Final:          40000000
+Expected number(num):   40000000
+Verification:           OK
+CSV, 4, 10000000, atomic, 0.000000, 0.562033, OK
+
+
+=== threads=4, iterations=10000000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.574843
+Counter Final:          40000000
+Expected number(num):   40000000
+Verification:           OK
+CSV, 4, 10000000, atomic, 0.000000, 0.574843, OK
+
+
+=== threads=4, iterations=10000000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                4
+Iterattions per thread: 10000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.544875
+Counter Final:          40000000
+Expected number(num):   40000000
+Verification:           OK
+CSV, 4, 10000000, atomic, 0.000000, 0.544875, OK
+
+
+=== threads=8, iterations=1000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.002984
+Counter Final:          8000
+Expected number(num):   8000
+Verification:           OK
+CSV, 8, 1000, mutex, 0.000000, 0.002984, OK
+
+
+=== threads=8, iterations=1000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.001198
+Counter Final:          8000
+Expected number(num):   8000
+Verification:           OK
+CSV, 8, 1000, mutex, 0.000000, 0.001198, OK
+
+
+=== threads=8, iterations=1000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.000962
+Counter Final:          8000
+Expected number(num):   8000
+Verification:           OK
+CSV, 8, 1000, mutex, 0.000000, 0.000962, OK
+
+
+=== threads=8, iterations=1000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.000903
+Counter Final:          8000
+Expected number(num):   8000
+Verification:           OK
+CSV, 8, 1000, rwlock, 0.000003, 0.000903, OK
+
+
+=== threads=8, iterations=1000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         0.002093
+Counter Final:          8000
+Expected number(num):   8000
+Verification:           OK
+CSV, 8, 1000, rwlock, 0.000004, 0.002093, OK
+
+
+=== threads=8, iterations=1000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         0.000838
+Counter Final:          8000
+Expected number(num):   8000
+Verification:           OK
+CSV, 8, 1000, rwlock, 0.000004, 0.000838, OK
+
+
+=== threads=8, iterations=1000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000715
+Counter Final:          8000
+Expected number(num):   8000
+Verification:           OK
+CSV, 8, 1000, atomic, 0.000000, 0.000715, OK
+
+
+=== threads=8, iterations=1000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000749
+Counter Final:          8000
+Expected number(num):   8000
+Verification:           OK
+CSV, 8, 1000, atomic, 0.000000, 0.000749, OK
+
+
+=== threads=8, iterations=1000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000
+Method used:            atomic
+Initialization time:    0.000001
+Execution time:         0.002650
+Counter Final:          8000
+Expected number(num):   8000
+Verification:           OK
+CSV, 8, 1000, atomic, 0.000001, 0.002650, OK
+
+
+=== threads=8, iterations=10000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000
+Method used:            mutex
+Initialization time:    0.000001
+Execution time:         0.002370
+Counter Final:          80000
+Expected number(num):   80000
+Verification:           OK
+CSV, 8, 10000, mutex, 0.000001, 0.002370, OK
+
+
+=== threads=8, iterations=10000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.002866
+Counter Final:          80000
+Expected number(num):   80000
+Verification:           OK
+CSV, 8, 10000, mutex, 0.000000, 0.002866, OK
+
+
+=== threads=8, iterations=10000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.002684
+Counter Final:          80000
+Expected number(num):   80000
+Verification:           OK
+CSV, 8, 10000, mutex, 0.000000, 0.002684, OK
+
+
+=== threads=8, iterations=10000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.004749
+Counter Final:          80000
+Expected number(num):   80000
+Verification:           OK
+CSV, 8, 10000, rwlock, 0.000003, 0.004749, OK
+
+
+=== threads=8, iterations=10000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.004748
+Counter Final:          80000
+Expected number(num):   80000
+Verification:           OK
+CSV, 8, 10000, rwlock, 0.000003, 0.004748, OK
+
+
+=== threads=8, iterations=10000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         0.005010
+Counter Final:          80000
+Expected number(num):   80000
+Verification:           OK
+CSV, 8, 10000, rwlock, 0.000004, 0.005010, OK
+
+
+=== threads=8, iterations=10000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.001330
+Counter Final:          80000
+Expected number(num):   80000
+Verification:           OK
+CSV, 8, 10000, atomic, 0.000000, 0.001330, OK
+
+
+=== threads=8, iterations=10000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.001586
+Counter Final:          80000
+Expected number(num):   80000
+Verification:           OK
+CSV, 8, 10000, atomic, 0.000000, 0.001586, OK
+
+
+=== threads=8, iterations=10000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.000877
+Counter Final:          80000
+Expected number(num):   80000
+Verification:           OK
+CSV, 8, 10000, atomic, 0.000000, 0.000877, OK
+
+
+=== threads=8, iterations=100000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 100000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.025419
+Counter Final:          800000
+Expected number(num):   800000
+Verification:           OK
+CSV, 8, 100000, mutex, 0.000000, 0.025419, OK
+
+
+=== threads=8, iterations=100000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 100000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.025409
+Counter Final:          800000
+Expected number(num):   800000
+Verification:           OK
+CSV, 8, 100000, mutex, 0.000000, 0.025409, OK
+
+
+=== threads=8, iterations=100000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 100000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.025783
+Counter Final:          800000
+Expected number(num):   800000
+Verification:           OK
+CSV, 8, 100000, mutex, 0.000000, 0.025783, OK
+
+
+=== threads=8, iterations=100000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 100000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.056037
+Counter Final:          800000
+Expected number(num):   800000
+Verification:           OK
+CSV, 8, 100000, rwlock, 0.000003, 0.056037, OK
+
+
+=== threads=8, iterations=100000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 100000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.056813
+Counter Final:          800000
+Expected number(num):   800000
+Verification:           OK
+CSV, 8, 100000, rwlock, 0.000003, 0.056813, OK
+
+
+=== threads=8, iterations=100000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 100000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.056000
+Counter Final:          800000
+Expected number(num):   800000
+Verification:           OK
+CSV, 8, 100000, rwlock, 0.000003, 0.056000, OK
+
+
+=== threads=8, iterations=100000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 100000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.011860
+Counter Final:          800000
+Expected number(num):   800000
+Verification:           OK
+CSV, 8, 100000, atomic, 0.000000, 0.011860, OK
+
+
+=== threads=8, iterations=100000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 100000
+Method used:            atomic
+Initialization time:    0.000001
+Execution time:         0.012332
+Counter Final:          800000
+Expected number(num):   800000
+Verification:           OK
+CSV, 8, 100000, atomic, 0.000001, 0.012332, OK
+
+
+=== threads=8, iterations=100000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 100000
+Method used:            atomic
+Initialization time:    0.000001
+Execution time:         0.012015
+Counter Final:          800000
+Expected number(num):   800000
+Verification:           OK
+CSV, 8, 100000, atomic, 0.000001, 0.012015, OK
+
+
+=== threads=8, iterations=1000000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.253208
+Counter Final:          8000000
+Expected number(num):   8000000
+Verification:           OK
+CSV, 8, 1000000, mutex, 0.000000, 0.253208, OK
+
+
+=== threads=8, iterations=1000000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.258539
+Counter Final:          8000000
+Expected number(num):   8000000
+Verification:           OK
+CSV, 8, 1000000, mutex, 0.000000, 0.258539, OK
+
+
+=== threads=8, iterations=1000000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.257013
+Counter Final:          8000000
+Expected number(num):   8000000
+Verification:           OK
+CSV, 8, 1000000, mutex, 0.000000, 0.257013, OK
+
+
+=== threads=8, iterations=1000000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.587558
+Counter Final:          8000000
+Expected number(num):   8000000
+Verification:           OK
+CSV, 8, 1000000, rwlock, 0.000003, 0.587558, OK
+
+
+=== threads=8, iterations=1000000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.597875
+Counter Final:          8000000
+Expected number(num):   8000000
+Verification:           OK
+CSV, 8, 1000000, rwlock, 0.000003, 0.597875, OK
+
+
+=== threads=8, iterations=1000000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.576195
+Counter Final:          8000000
+Expected number(num):   8000000
+Verification:           OK
+CSV, 8, 1000000, rwlock, 0.000003, 0.576195, OK
+
+
+=== threads=8, iterations=1000000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.125156
+Counter Final:          8000000
+Expected number(num):   8000000
+Verification:           OK
+CSV, 8, 1000000, atomic, 0.000000, 0.125156, OK
+
+
+=== threads=8, iterations=1000000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.122055
+Counter Final:          8000000
+Expected number(num):   8000000
+Verification:           OK
+CSV, 8, 1000000, atomic, 0.000000, 0.122055, OK
+
+
+=== threads=8, iterations=1000000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 1000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.117769
+Counter Final:          8000000
+Expected number(num):   8000000
+Verification:           OK
+CSV, 8, 1000000, atomic, 0.000000, 0.117769, OK
+
+
+=== threads=8, iterations=10000000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         2.686483
+Counter Final:          80000000
+Expected number(num):   80000000
+Verification:           OK
+CSV, 8, 10000000, mutex, 0.000000, 2.686483, OK
+
+
+=== threads=8, iterations=10000000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         2.674351
+Counter Final:          80000000
+Expected number(num):   80000000
+Verification:           OK
+CSV, 8, 10000000, mutex, 0.000000, 2.674351, OK
+
+
+=== threads=8, iterations=10000000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         2.694988
+Counter Final:          80000000
+Expected number(num):   80000000
+Verification:           OK
+CSV, 8, 10000000, mutex, 0.000000, 2.694988, OK
+
+
+=== threads=8, iterations=10000000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         6.239365
+Counter Final:          80000000
+Expected number(num):   80000000
+Verification:           OK
+CSV, 8, 10000000, rwlock, 0.000004, 6.239365, OK
+
+
+=== threads=8, iterations=10000000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         6.201478
+Counter Final:          80000000
+Expected number(num):   80000000
+Verification:           OK
+CSV, 8, 10000000, rwlock, 0.000003, 6.201478, OK
+
+
+=== threads=8, iterations=10000000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         6.294778
+Counter Final:          80000000
+Expected number(num):   80000000
+Verification:           OK
+CSV, 8, 10000000, rwlock, 0.000003, 6.294778, OK
+
+
+=== threads=8, iterations=10000000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         1.274578
+Counter Final:          80000000
+Expected number(num):   80000000
+Verification:           OK
+CSV, 8, 10000000, atomic, 0.000000, 1.274578, OK
+
+
+=== threads=8, iterations=10000000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         1.252056
+Counter Final:          80000000
+Expected number(num):   80000000
+Verification:           OK
+CSV, 8, 10000000, atomic, 0.000000, 1.252056, OK
+
+
+=== threads=8, iterations=10000000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                8
+Iterattions per thread: 10000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         1.252754
+Counter Final:          80000000
+Expected number(num):   80000000
+Verification:           OK
+CSV, 8, 10000000, atomic, 0.000000, 1.252754, OK
+
+
+=== threads=16, iterations=1000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.001739
+Counter Final:          16000
+Expected number(num):   16000
+Verification:           OK
+CSV, 16, 1000, mutex, 0.000000, 0.001739, OK
+
+
+=== threads=16, iterations=1000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.001503
+Counter Final:          16000
+Expected number(num):   16000
+Verification:           OK
+CSV, 16, 1000, mutex, 0.000000, 0.001503, OK
+
+
+=== threads=16, iterations=1000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.003187
+Counter Final:          16000
+Expected number(num):   16000
+Verification:           OK
+CSV, 16, 1000, mutex, 0.000000, 0.003187, OK
+
+
+=== threads=16, iterations=1000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.002369
+Counter Final:          16000
+Expected number(num):   16000
+Verification:           OK
+CSV, 16, 1000, rwlock, 0.000003, 0.002369, OK
+
+
+=== threads=16, iterations=1000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.001727
+Counter Final:          16000
+Expected number(num):   16000
+Verification:           OK
+CSV, 16, 1000, rwlock, 0.000003, 0.001727, OK
+
+
+=== threads=16, iterations=1000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.001881
+Counter Final:          16000
+Expected number(num):   16000
+Verification:           OK
+CSV, 16, 1000, rwlock, 0.000003, 0.001881, OK
+
+
+=== threads=16, iterations=1000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.001633
+Counter Final:          16000
+Expected number(num):   16000
+Verification:           OK
+CSV, 16, 1000, atomic, 0.000000, 0.001633, OK
+
+
+=== threads=16, iterations=1000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.002412
+Counter Final:          16000
+Expected number(num):   16000
+Verification:           OK
+CSV, 16, 1000, atomic, 0.000000, 0.002412, OK
+
+
+=== threads=16, iterations=1000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000
+Method used:            atomic
+Initialization time:    0.000001
+Execution time:         0.002778
+Counter Final:          16000
+Expected number(num):   16000
+Verification:           OK
+CSV, 16, 1000, atomic, 0.000001, 0.002778, OK
+
+
+=== threads=16, iterations=10000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.004901
+Counter Final:          160000
+Expected number(num):   160000
+Verification:           OK
+CSV, 16, 10000, mutex, 0.000000, 0.004901, OK
+
+
+=== threads=16, iterations=10000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.005656
+Counter Final:          160000
+Expected number(num):   160000
+Verification:           OK
+CSV, 16, 10000, mutex, 0.000000, 0.005656, OK
+
+
+=== threads=16, iterations=10000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000
+Method used:            mutex
+Initialization time:    0.000001
+Execution time:         0.005069
+Counter Final:          160000
+Expected number(num):   160000
+Verification:           OK
+CSV, 16, 10000, mutex, 0.000001, 0.005069, OK
+
+
+=== threads=16, iterations=10000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         0.012809
+Counter Final:          160000
+Expected number(num):   160000
+Verification:           OK
+CSV, 16, 10000, rwlock, 0.000004, 0.012809, OK
+
+
+=== threads=16, iterations=10000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.011046
+Counter Final:          160000
+Expected number(num):   160000
+Verification:           OK
+CSV, 16, 10000, rwlock, 0.000003, 0.011046, OK
+
+
+=== threads=16, iterations=10000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         0.010876
+Counter Final:          160000
+Expected number(num):   160000
+Verification:           OK
+CSV, 16, 10000, rwlock, 0.000004, 0.010876, OK
+
+
+=== threads=16, iterations=10000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.001697
+Counter Final:          160000
+Expected number(num):   160000
+Verification:           OK
+CSV, 16, 10000, atomic, 0.000000, 0.001697, OK
+
+
+=== threads=16, iterations=10000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.001564
+Counter Final:          160000
+Expected number(num):   160000
+Verification:           OK
+CSV, 16, 10000, atomic, 0.000000, 0.001564, OK
+
+
+=== threads=16, iterations=10000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.006246
+Counter Final:          160000
+Expected number(num):   160000
+Verification:           OK
+CSV, 16, 10000, atomic, 0.000000, 0.006246, OK
+
+
+=== threads=16, iterations=100000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 100000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.050413
+Counter Final:          1600000
+Expected number(num):   1600000
+Verification:           OK
+CSV, 16, 100000, mutex, 0.000000, 0.050413, OK
+
+
+=== threads=16, iterations=100000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 100000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.051294
+Counter Final:          1600000
+Expected number(num):   1600000
+Verification:           OK
+CSV, 16, 100000, mutex, 0.000000, 0.051294, OK
+
+
+=== threads=16, iterations=100000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 100000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.048261
+Counter Final:          1600000
+Expected number(num):   1600000
+Verification:           OK
+CSV, 16, 100000, mutex, 0.000000, 0.048261, OK
+
+
+=== threads=16, iterations=100000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 100000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         0.136281
+Counter Final:          1600000
+Expected number(num):   1600000
+Verification:           OK
+CSV, 16, 100000, rwlock, 0.000004, 0.136281, OK
+
+
+=== threads=16, iterations=100000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 100000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.162360
+Counter Final:          1600000
+Expected number(num):   1600000
+Verification:           OK
+CSV, 16, 100000, rwlock, 0.000003, 0.162360, OK
+
+
+=== threads=16, iterations=100000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 100000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         0.181356
+Counter Final:          1600000
+Expected number(num):   1600000
+Verification:           OK
+CSV, 16, 100000, rwlock, 0.000003, 0.181356, OK
+
+
+=== threads=16, iterations=100000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 100000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.025387
+Counter Final:          1600000
+Expected number(num):   1600000
+Verification:           OK
+CSV, 16, 100000, atomic, 0.000000, 0.025387, OK
+
+
+=== threads=16, iterations=100000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 100000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.025919
+Counter Final:          1600000
+Expected number(num):   1600000
+Verification:           OK
+CSV, 16, 100000, atomic, 0.000000, 0.025919, OK
+
+
+=== threads=16, iterations=100000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 100000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.026420
+Counter Final:          1600000
+Expected number(num):   1600000
+Verification:           OK
+CSV, 16, 100000, atomic, 0.000000, 0.026420, OK
+
+
+=== threads=16, iterations=1000000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.485177
+Counter Final:          16000000
+Expected number(num):   16000000
+Verification:           OK
+CSV, 16, 1000000, mutex, 0.000000, 0.485177, OK
+
+
+=== threads=16, iterations=1000000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000000
+Method used:            mutex
+Initialization time:    0.000001
+Execution time:         0.483876
+Counter Final:          16000000
+Expected number(num):   16000000
+Verification:           OK
+CSV, 16, 1000000, mutex, 0.000001, 0.483876, OK
+
+
+=== threads=16, iterations=1000000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         0.489186
+Counter Final:          16000000
+Expected number(num):   16000000
+Verification:           OK
+CSV, 16, 1000000, mutex, 0.000000, 0.489186, OK
+
+
+=== threads=16, iterations=1000000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         1.848581
+Counter Final:          16000000
+Expected number(num):   16000000
+Verification:           OK
+CSV, 16, 1000000, rwlock, 0.000003, 1.848581, OK
+
+
+=== threads=16, iterations=1000000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         1.728255
+Counter Final:          16000000
+Expected number(num):   16000000
+Verification:           OK
+CSV, 16, 1000000, rwlock, 0.000003, 1.728255, OK
+
+
+=== threads=16, iterations=1000000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000000
+Method used:            rwlock
+Initialization time:    0.000003
+Execution time:         1.852605
+Counter Final:          16000000
+Expected number(num):   16000000
+Verification:           OK
+CSV, 16, 1000000, rwlock, 0.000003, 1.852605, OK
+
+
+=== threads=16, iterations=1000000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.250365
+Counter Final:          16000000
+Expected number(num):   16000000
+Verification:           OK
+CSV, 16, 1000000, atomic, 0.000000, 0.250365, OK
+
+
+=== threads=16, iterations=1000000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.246897
+Counter Final:          16000000
+Expected number(num):   16000000
+Verification:           OK
+CSV, 16, 1000000, atomic, 0.000000, 0.246897, OK
+
+
+=== threads=16, iterations=1000000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 1000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         0.240966
+Counter Final:          16000000
+Expected number(num):   16000000
+Verification:           OK
+CSV, 16, 1000000, atomic, 0.000000, 0.240966, OK
+
+
+=== threads=16, iterations=10000000, method=mutex, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         4.779141
+Counter Final:          160000000
+Expected number(num):   160000000
+Verification:           OK
+CSV, 16, 10000000, mutex, 0.000000, 4.779141, OK
+
+
+=== threads=16, iterations=10000000, method=mutex, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         4.874712
+Counter Final:          160000000
+Expected number(num):   160000000
+Verification:           OK
+CSV, 16, 10000000, mutex, 0.000000, 4.874712, OK
+
+
+=== threads=16, iterations=10000000, method=mutex, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000000
+Method used:            mutex
+Initialization time:    0.000000
+Execution time:         4.920712
+Counter Final:          160000000
+Expected number(num):   160000000
+Verification:           OK
+CSV, 16, 10000000, mutex, 0.000000, 4.920712, OK
+
+
+=== threads=16, iterations=10000000, method=rwlock, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000000
+Method used:            rwlock
+Initialization time:    0.000007
+Execution time:         20.133529
+Counter Final:          160000000
+Expected number(num):   160000000
+Verification:           OK
+CSV, 16, 10000000, rwlock, 0.000007, 20.133529, OK
+
+
+=== threads=16, iterations=10000000, method=rwlock, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000000
+Method used:            rwlock
+Initialization time:    0.000006
+Execution time:         20.480322
+Counter Final:          160000000
+Expected number(num):   160000000
+Verification:           OK
+CSV, 16, 10000000, rwlock, 0.000006, 20.480322, OK
+
+
+=== threads=16, iterations=10000000, method=rwlock, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000000
+Method used:            rwlock
+Initialization time:    0.000004
+Execution time:         19.631150
+Counter Final:          160000000
+Expected number(num):   160000000
+Verification:           OK
+CSV, 16, 10000000, rwlock, 0.000004, 19.631150, OK
+
+
+=== threads=16, iterations=10000000, method=atomic, run=1 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         2.539457
+Counter Final:          160000000
+Expected number(num):   160000000
+Verification:           OK
+CSV, 16, 10000000, atomic, 0.000000, 2.539457, OK
+
+
+=== threads=16, iterations=10000000, method=atomic, run=2 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000000
+Method used:            atomic
+Initialization time:    0.000000
+Execution time:         2.505561
+Counter Final:          160000000
+Expected number(num):   160000000
+Verification:           OK
+CSV, 16, 10000000, atomic, 0.000000, 2.505561, OK
+
+
+=== threads=16, iterations=10000000, method=atomic, run=3 ===
+Hello from the main thread
+exercise 1.2 - shared variable (counter) addition
+Threads:                16
+Iterattions per thread: 10000000
+Method used:            atomic
+Initialization time:    0.000001
+Execution time:         2.518245
+Counter Final:          160000000
+Expected number(num):   160000000
+Verification:           OK
+CSV, 16, 10000000, atomic, 0.000001, 2.518245, OK
+
+
