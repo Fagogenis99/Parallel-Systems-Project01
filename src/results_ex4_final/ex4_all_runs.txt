@@ -1,0 +1,130 @@
+# Ex 1.4 Bank Simulation Experiments Log
+
+=== Read=10, Lock=1, Run=1 ===
+Initial Sum Of Money: 607090
+Starting simulation with Lock Type 1...
+Execution Time: 0.531297 seconds
+Final Sum Of Money:   607090
+Verification: SUCCESS!
+
+
+=== Read=10, Lock=1, Run=2 ===
+Initial Sum Of Money: 592695
+Starting simulation with Lock Type 1...
+Execution Time: 0.531703 seconds
+Final Sum Of Money:   592695
+Verification: SUCCESS!
+
+
+=== Read=10, Lock=2, Run=1 ===
+Initial Sum Of Money: 592695
+Starting simulation with Lock Type 2...
+Execution Time: 0.893067 seconds
+Final Sum Of Money:   592695
+Verification: SUCCESS!
+
+
+=== Read=10, Lock=2, Run=2 ===
+Initial Sum Of Money: 601087
+Starting simulation with Lock Type 2...
+Execution Time: 0.880693 seconds
+Final Sum Of Money:   601087
+Verification: SUCCESS!
+
+
+=== Read=10, Lock=3, Run=1 ===
+Initial Sum Of Money: 592436
+Starting simulation with Lock Type 3...
+Execution Time: 0.153567 seconds
+Final Sum Of Money:   592436
+Verification: SUCCESS!
+
+
+=== Read=10, Lock=3, Run=2 ===
+Initial Sum Of Money: 592436
+Starting simulation with Lock Type 3...
+Execution Time: 0.158819 seconds
+Final Sum Of Money:   592436
+Verification: SUCCESS!
+
+
+=== Read=10, Lock=4, Run=1 ===
+Initial Sum Of Money: 592436
+Starting simulation with Lock Type 4...
+Execution Time: 0.160073 seconds
+Final Sum Of Money:   592436
+Verification: SUCCESS!
+
+
+=== Read=10, Lock=4, Run=2 ===
+Initial Sum Of Money: 592436
+Starting simulation with Lock Type 4...
+Execution Time: 0.159493 seconds
+Final Sum Of Money:   592436
+Verification: SUCCESS!
+
+
+=== Read=90, Lock=1, Run=1 ===
+Initial Sum Of Money: 595298
+Starting simulation with Lock Type 1...
+Execution Time: 5.244658 seconds
+Final Sum Of Money:   595298
+Verification: SUCCESS!
+
+
+=== Read=90, Lock=1, Run=2 ===
+Initial Sum Of Money: 601896
+Starting simulation with Lock Type 1...
+Execution Time: 4.956604 seconds
+Final Sum Of Money:   601896
+Verification: SUCCESS!
+
+
+=== Read=90, Lock=2, Run=1 ===
+Initial Sum Of Money: 592598
+Starting simulation with Lock Type 2...
+Execution Time: 3.038710 seconds
+Final Sum Of Money:   592598
+Verification: SUCCESS!
+
+
+=== Read=90, Lock=2, Run=2 ===
+Initial Sum Of Money: 588576
+Starting simulation with Lock Type 2...
+Execution Time: 3.041499 seconds
+Final Sum Of Money:   588576
+Verification: SUCCESS!
+
+
+=== Read=90, Lock=3, Run=1 ===
+Initial Sum Of Money: 593450
+Starting simulation with Lock Type 3...
+Execution Time: 1.289996 seconds
+Final Sum Of Money:   593450
+Verification: SUCCESS!
+
+
+=== Read=90, Lock=3, Run=2 ===
+Initial Sum Of Money: 590335
+Starting simulation with Lock Type 3...
+Execution Time: 1.295693 seconds
+Final Sum Of Money:   590335
+Verification: SUCCESS!
+
+
+=== Read=90, Lock=4, Run=1 ===
+Initial Sum Of Money: 612457
+Starting simulation with Lock Type 4...
+Execution Time: 1.293520 seconds
+Final Sum Of Money:   612457
+Verification: SUCCESS!
+
+
+=== Read=90, Lock=4, Run=2 ===
+Initial Sum Of Money: 597535
+Starting simulation with Lock Type 4...
+Execution Time: 1.291652 seconds
+Final Sum Of Money:   597535
+Verification: SUCCESS!
+
+
