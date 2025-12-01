@@ -5,18 +5,14 @@ from pathlib import Path
 import csv
 import re
 
-# ================= CONFIGURATION =================
-# Name of your compiled C executable
 EXE_NAME = "ex4"
-
-# Path to compiled C program (matches your structure: parent -> parent -> exe)
 EXE = Path(__file__).resolve().parent.parent / EXE_NAME
 
 # Where to store the results of the experiments
 RESULT_DIR = Path(__file__).resolve().parent.parent / "results_ex4_final"
 RESULT_DIR.mkdir(exist_ok=True)
 
-# --- EXPERIMENT PARAMETERS (Max 5 Minutes) ---
+# --- EXPERIMENT PARAMETERS ---
 ACCOUNTS = 1000
 TRANSACTIONS = 20000    # Enough to see differences, fast enough to finish
 THREADS = 4             # Fixed at 4 threads
@@ -33,7 +29,6 @@ RUNS = 2
 
 # File that will contain all raw outputs
 MASTER_LOG = RESULT_DIR / "ex4_all_runs.txt"
-# =================================================
 
 def parse_time(line):
     """Extracts the floating point number from a line."""
@@ -103,7 +98,6 @@ def main():
                     else:
                         print(f"[WARN] Run failed or verification error for Read={rp}, Lock={lt}")
 
-    # ---- Aggregate Results ----
     # summary[(rp, lt)] = avg_time
     summary = {}
     for key, times in results_raw.items():

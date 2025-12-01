@@ -5,14 +5,9 @@ from pathlib import Path
 import csv
 import re
 
-# ================= CONFIGURATION =================
-# Name of your compiled C executable
 EXE_NAME = "ex3"
-
-# Path to compiled C program (matches your structure: parent -> parent -> exe)
 EXE = Path(__file__).resolve().parent.parent / EXE_NAME
 
-# Where to store the results of the experiments
 RESULT_DIR = Path(__file__).resolve().parent.parent / "results_ex3"
 RESULT_DIR.mkdir(exist_ok=True)
 
@@ -23,7 +18,6 @@ ARRAY_SIZES = [100000, 1000000, 10000000, 50000000, 100000000]
 # Repetitions: how many times we run each size to get an average
 RUNS = 3
 
-# File that will contain all raw outputs
 MASTER_LOG = RESULT_DIR / "ex3_all_runs.txt"
 # =================================================
 
@@ -98,7 +92,6 @@ def main():
 
                 results_raw[N].append((t_serial, t_bad, t_good))
 
-    # ---- Aggregate & Save ----
     summary = {}
     for N, runs in results_raw.items():
         if not runs: continue

@@ -6,7 +6,6 @@ import csv
 import re
 
 EXE_NAME = "ex5"
-# Η διαδρομή ψάχνει 2 φακέλους πάνω (src/scripts -> src -> root)
 EXE = Path(__file__).resolve().parent.parent / EXE_NAME
 RESULT_DIR = Path(__file__).resolve().parent.parent / "results_ex5"
 RESULT_DIR.mkdir(exist_ok=True)
@@ -16,7 +15,6 @@ MASTER_LOG = RESULT_DIR / "ex5_all_runs.txt"
 THREADS = [2, 4]
 ITERATIONS = [1000, 1000000] 
 RUNS = 3
-# =================================================
 
 def parse_time(line):
     # Ψάχνουμε δεκαδικό αριθμό (π.χ. 0.123456)
