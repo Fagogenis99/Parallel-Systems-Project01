@@ -1,0 +1,134 @@
+# Ex 1.5 Barrier Log
+
+=== Th=2, It=1000, Run=1 ===
+Running Barrier Test: 2 Threads, 1000 Iterations
+
+Pthread Barrier Time:    0.003861 sec
+Cond Var Barrier Time:   0.004740 sec
+Sense Reversal Time:     0.000335 sec
+
+--- RESULTS ---
+Pthread: 0.003861 | Cond: 0.004740 | Sense: 0.000335
+
+
+=== Th=2, It=1000, Run=2 ===
+Running Barrier Test: 2 Threads, 1000 Iterations
+
+Pthread Barrier Time:    0.003470 sec
+Cond Var Barrier Time:   0.004729 sec
+Sense Reversal Time:     0.000384 sec
+
+--- RESULTS ---
+Pthread: 0.003470 | Cond: 0.004729 | Sense: 0.000384
+
+
+=== Th=2, It=1000, Run=3 ===
+Running Barrier Test: 2 Threads, 1000 Iterations
+
+Pthread Barrier Time:    0.003681 sec
+Cond Var Barrier Time:   0.004846 sec
+Sense Reversal Time:     0.000327 sec
+
+--- RESULTS ---
+Pthread: 0.003681 | Cond: 0.004846 | Sense: 0.000327
+
+
+=== Th=2, It=1000000, Run=1 ===
+Running Barrier Test: 2 Threads, 1000000 Iterations
+
+Pthread Barrier Time:    2.300787 sec
+Cond Var Barrier Time:   3.637401 sec
+Sense Reversal Time:     0.169868 sec
+
+--- RESULTS ---
+Pthread: 2.300787 | Cond: 3.637401 | Sense: 0.169868
+
+
+=== Th=2, It=1000000, Run=2 ===
+Running Barrier Test: 2 Threads, 1000000 Iterations
+
+Pthread Barrier Time:    2.113677 sec
+Cond Var Barrier Time:   3.611414 sec
+Sense Reversal Time:     0.178087 sec
+
+--- RESULTS ---
+Pthread: 2.113677 | Cond: 3.611414 | Sense: 0.178087
+
+
+=== Th=2, It=1000000, Run=3 ===
+Running Barrier Test: 2 Threads, 1000000 Iterations
+
+Pthread Barrier Time:    2.154993 sec
+Cond Var Barrier Time:   3.628419 sec
+Sense Reversal Time:     0.171642 sec
+
+--- RESULTS ---
+Pthread: 2.154993 | Cond: 3.628419 | Sense: 0.171642
+
+
+=== Th=4, It=1000, Run=1 ===
+Running Barrier Test: 4 Threads, 1000 Iterations
+
+Pthread Barrier Time:    0.005322 sec
+Cond Var Barrier Time:   0.007220 sec
+Sense Reversal Time:     0.007823 sec
+
+--- RESULTS ---
+Pthread: 0.005322 | Cond: 0.007220 | Sense: 0.007823
+
+
+=== Th=4, It=1000, Run=2 ===
+Running Barrier Test: 4 Threads, 1000 Iterations
+
+Pthread Barrier Time:    0.005304 sec
+Cond Var Barrier Time:   0.007270 sec
+Sense Reversal Time:     0.008333 sec
+
+--- RESULTS ---
+Pthread: 0.005304 | Cond: 0.007270 | Sense: 0.008333
+
+
+=== Th=4, It=1000, Run=3 ===
+Running Barrier Test: 4 Threads, 1000 Iterations
+
+Pthread Barrier Time:    0.004617 sec
+Cond Var Barrier Time:   0.007198 sec
+Sense Reversal Time:     0.019583 sec
+
+--- RESULTS ---
+Pthread: 0.004617 | Cond: 0.007198 | Sense: 0.019583
+
+
+=== Th=4, It=1000000, Run=1 ===
+Running Barrier Test: 4 Threads, 1000000 Iterations
+
+Pthread Barrier Time:    4.263952 sec
+Cond Var Barrier Time:   7.298511 sec
+Sense Reversal Time:     2.525461 sec
+
+--- RESULTS ---
+Pthread: 4.263952 | Cond: 7.298511 | Sense: 2.525461
+
+
+=== Th=4, It=1000000, Run=2 ===
+Running Barrier Test: 4 Threads, 1000000 Iterations
+
+Pthread Barrier Time:    4.301348 sec
+Cond Var Barrier Time:   7.187373 sec
+Sense Reversal Time:     2.575407 sec
+
+--- RESULTS ---
+Pthread: 4.301348 | Cond: 7.187373 | Sense: 2.575407
+
+
+=== Th=4, It=1000000, Run=3 ===
+Running Barrier Test: 4 Threads, 1000000 Iterations
+
+Pthread Barrier Time:    4.251646 sec
+Cond Var Barrier Time:   7.192430 sec
+Sense Reversal Time:     2.555587 sec
+
+--- RESULTS ---
+Pthread: 4.251646 | Cond: 7.192430 | Sense: 2.555587
+
+
