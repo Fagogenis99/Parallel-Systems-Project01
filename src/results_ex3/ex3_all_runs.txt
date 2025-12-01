@@ -2,256 +2,256 @@
 
 === Array Size N=100000, run=1 ===
 Initializing arrays with 100000 elements each...
-Initialization time: 0.005232 seconds
- Serial Execution time: 0.000955 seconds
+Initialization time: 0.005018 seconds
+ Serial Execution time: 0.000590 seconds
 Starting Parallel Execution with 4 threads...
- Parallel Execution time: 0.001857 seconds
+ Parallel Execution time: 0.000588 seconds
    Verification: SUCCESS! Serial and Parallel results match.
 Starting Parallel Execution (Optimized)...
- Parallel (optimized) time:    0.000576 seconds
+ Parallel (optimized) time:    0.000435 seconds
    Verification (Optimized): SUCCESS
 
 --- RESULTS SUMMARY (N=100000) ---
-            Serial Time: 0.000955
-          Parallel Time: 0.001857
-Optimized Parallel Time: 0.000576
+            Serial Time: 0.000590
+          Parallel Time: 0.000588
+Optimized Parallel Time: 0.000435
 
 
 === Array Size N=100000, run=2 ===
 Initializing arrays with 100000 elements each...
-Initialization time: 0.005092 seconds
- Serial Execution time: 0.000948 seconds
+Initialization time: 0.004731 seconds
+ Serial Execution time: 0.000592 seconds
 Starting Parallel Execution with 4 threads...
- Parallel Execution time: 0.001601 seconds
+ Parallel Execution time: 0.000529 seconds
    Verification: SUCCESS! Serial and Parallel results match.
 Starting Parallel Execution (Optimized)...
- Parallel (optimized) time:    0.000559 seconds
+ Parallel (optimized) time:    0.000448 seconds
    Verification (Optimized): SUCCESS
 
 --- RESULTS SUMMARY (N=100000) ---
-            Serial Time: 0.000948
-          Parallel Time: 0.001601
-Optimized Parallel Time: 0.000559
+            Serial Time: 0.000592
+          Parallel Time: 0.000529
+Optimized Parallel Time: 0.000448
 
 
 === Array Size N=100000, run=3 ===
 Initializing arrays with 100000 elements each...
-Initialization time: 0.005031 seconds
- Serial Execution time: 0.000949 seconds
+Initialization time: 0.004703 seconds
+ Serial Execution time: 0.000589 seconds
 Starting Parallel Execution with 4 threads...
- Parallel Execution time: 0.001595 seconds
+ Parallel Execution time: 0.000708 seconds
    Verification: SUCCESS! Serial and Parallel results match.
 Starting Parallel Execution (Optimized)...
- Parallel (optimized) time:    0.000607 seconds
+ Parallel (optimized) time:    0.000446 seconds
    Verification (Optimized): SUCCESS
 
 --- RESULTS SUMMARY (N=100000) ---
-            Serial Time: 0.000949
-          Parallel Time: 0.001595
-Optimized Parallel Time: 0.000607
+            Serial Time: 0.000589
+          Parallel Time: 0.000708
+Optimized Parallel Time: 0.000446
 
 
 === Array Size N=1000000, run=1 ===
 Initializing arrays with 1000000 elements each...
-Initialization time: 0.043380 seconds
- Serial Execution time: 0.007448 seconds
+Initialization time: 0.042458 seconds
+ Serial Execution time: 0.004934 seconds
 Starting Parallel Execution with 4 threads...
- Parallel Execution time: 0.015442 seconds
+ Parallel Execution time: 0.005027 seconds
    Verification: SUCCESS! Serial and Parallel results match.
 Starting Parallel Execution (Optimized)...
- Parallel (optimized) time:    0.006904 seconds
+ Parallel (optimized) time:    0.004625 seconds
    Verification (Optimized): SUCCESS
 
 --- RESULTS SUMMARY (N=1000000) ---
-            Serial Time: 0.007448
-          Parallel Time: 0.015442
-Optimized Parallel Time: 0.006904
+            Serial Time: 0.004934
+          Parallel Time: 0.005027
+Optimized Parallel Time: 0.004625
 
 
 === Array Size N=1000000, run=2 ===
 Initializing arrays with 1000000 elements each...
-Initialization time: 0.040929 seconds
- Serial Execution time: 0.007532 seconds
+Initialization time: 0.039963 seconds
+ Serial Execution time: 0.004917 seconds
 Starting Parallel Execution with 4 threads...
- Parallel Execution time: 0.013829 seconds
+ Parallel Execution time: 0.004388 seconds
    Verification: SUCCESS! Serial and Parallel results match.
 Starting Parallel Execution (Optimized)...
- Parallel (optimized) time:    0.007034 seconds
+ Parallel (optimized) time:    0.004633 seconds
    Verification (Optimized): SUCCESS
 
 --- RESULTS SUMMARY (N=1000000) ---
-            Serial Time: 0.007532
-          Parallel Time: 0.013829
-Optimized Parallel Time: 0.007034
+            Serial Time: 0.004917
+          Parallel Time: 0.004388
+Optimized Parallel Time: 0.004633
 
 
 === Array Size N=1000000, run=3 ===
 Initializing arrays with 1000000 elements each...
-Initialization time: 0.040781 seconds
- Serial Execution time: 0.007481 seconds
+Initialization time: 0.039775 seconds
+ Serial Execution time: 0.004778 seconds
 Starting Parallel Execution with 4 threads...
- Parallel Execution time: 0.011775 seconds
+ Parallel Execution time: 0.004885 seconds
    Verification: SUCCESS! Serial and Parallel results match.
 Starting Parallel Execution (Optimized)...
- Parallel (optimized) time:    0.007171 seconds
+ Parallel (optimized) time:    0.004647 seconds
    Verification (Optimized): SUCCESS
 
 --- RESULTS SUMMARY (N=1000000) ---
-            Serial Time: 0.007481
-          Parallel Time: 0.011775
-Optimized Parallel Time: 0.007171
+            Serial Time: 0.004778
+          Parallel Time: 0.004885
+Optimized Parallel Time: 0.004647
 
 
 === Array Size N=10000000, run=1 ===
 Initializing arrays with 10000000 elements each...
-Initialization time: 0.396531 seconds
- Serial Execution time: 0.075540 seconds
+Initialization time: 0.386806 seconds
+ Serial Execution time: 0.047947 seconds
 Starting Parallel Execution with 4 threads...
- Parallel Execution time: 0.168785 seconds
+ Parallel Execution time: 0.036715 seconds
    Verification: SUCCESS! Serial and Parallel results match.
 Starting Parallel Execution (Optimized)...
- Parallel (optimized) time:    0.037884 seconds
+ Parallel (optimized) time:    0.028818 seconds
    Verification (Optimized): SUCCESS
 
 --- RESULTS SUMMARY (N=10000000) ---
-            Serial Time: 0.075540
-          Parallel Time: 0.168785
-Optimized Parallel Time: 0.037884
+            Serial Time: 0.047947
+          Parallel Time: 0.036715
+Optimized Parallel Time: 0.028818
 
 
 === Array Size N=10000000, run=2 ===
 Initializing arrays with 10000000 elements each...
-Initialization time: 0.396634 seconds
- Serial Execution time: 0.074943 seconds
+Initialization time: 0.390284 seconds
+ Serial Execution time: 0.054624 seconds
 Starting Parallel Execution with 4 threads...
- Parallel Execution time: 0.155693 seconds
+ Parallel Execution time: 0.027935 seconds
    Verification: SUCCESS! Serial and Parallel results match.
 Starting Parallel Execution (Optimized)...
- Parallel (optimized) time:    0.037690 seconds
+ Parallel (optimized) time:    0.027987 seconds
    Verification (Optimized): SUCCESS
 
 --- RESULTS SUMMARY (N=10000000) ---
-            Serial Time: 0.074943
-          Parallel Time: 0.155693
-Optimized Parallel Time: 0.037690
+            Serial Time: 0.054624
+          Parallel Time: 0.027935
+Optimized Parallel Time: 0.027987
 
 
 === Array Size N=10000000, run=3 ===
 Initializing arrays with 10000000 elements each...
-Initialization time: 0.397767 seconds
- Serial Execution time: 0.075026 seconds
+Initialization time: 0.387303 seconds
+ Serial Execution time: 0.048743 seconds
 Starting Parallel Execution with 4 threads...
- Parallel Execution time: 0.139834 seconds
+ Parallel Execution time: 0.031048 seconds
    Verification: SUCCESS! Serial and Parallel results match.
 Starting Parallel Execution (Optimized)...
- Parallel (optimized) time:    0.036877 seconds
+ Parallel (optimized) time:    0.027851 seconds
    Verification (Optimized): SUCCESS
 
 --- RESULTS SUMMARY (N=10000000) ---
-            Serial Time: 0.075026
-          Parallel Time: 0.139834
-Optimized Parallel Time: 0.036877
+            Serial Time: 0.048743
+          Parallel Time: 0.031048
+Optimized Parallel Time: 0.027851
 
 
 === Array Size N=50000000, run=1 ===
 Initializing arrays with 50000000 elements each...
-Initialization time: 1.977208 seconds
- Serial Execution time: 0.380369 seconds
+Initialization time: 1.920769 seconds
+ Serial Execution time: 0.243413 seconds
 Starting Parallel Execution with 4 threads...
- Parallel Execution time: 0.688753 seconds
+ Parallel Execution time: 0.138683 seconds
    Verification: SUCCESS! Serial and Parallel results match.
 Starting Parallel Execution (Optimized)...
- Parallel (optimized) time:    0.181584 seconds
+ Parallel (optimized) time:    0.138874 seconds
    Verification (Optimized): SUCCESS
 
 --- RESULTS SUMMARY (N=50000000) ---
-            Serial Time: 0.380369
-          Parallel Time: 0.688753
-Optimized Parallel Time: 0.181584
+            Serial Time: 0.243413
+          Parallel Time: 0.138683
+Optimized Parallel Time: 0.138874
 
 
 === Array Size N=50000000, run=2 ===
 Initializing arrays with 50000000 elements each...
-Initialization time: 1.967914 seconds
- Serial Execution time: 0.376158 seconds
+Initialization time: 1.924344 seconds
+ Serial Execution time: 0.247724 seconds
 Starting Parallel Execution with 4 threads...
- Parallel Execution time: 0.605825 seconds
+ Parallel Execution time: 0.141438 seconds
    Verification: SUCCESS! Serial and Parallel results match.
 Starting Parallel Execution (Optimized)...
- Parallel (optimized) time:    0.182654 seconds
+ Parallel (optimized) time:    0.138830 seconds
    Verification (Optimized): SUCCESS
 
 --- RESULTS SUMMARY (N=50000000) ---
-            Serial Time: 0.376158
-          Parallel Time: 0.605825
-Optimized Parallel Time: 0.182654
+            Serial Time: 0.247724
+          Parallel Time: 0.141438
+Optimized Parallel Time: 0.138830
 
 
 === Array Size N=50000000, run=3 ===
 Initializing arrays with 50000000 elements each...
-Initialization time: 1.976583 seconds
- Serial Execution time: 0.378290 seconds
+Initialization time: 1.925626 seconds
+ Serial Execution time: 0.243727 seconds
 Starting Parallel Execution with 4 threads...
- Parallel Execution time: 0.685149 seconds
+ Parallel Execution time: 0.141792 seconds
    Verification: SUCCESS! Serial and Parallel results match.
 Starting Parallel Execution (Optimized)...
- Parallel (optimized) time:    0.183895 seconds
+ Parallel (optimized) time:    0.138319 seconds
    Verification (Optimized): SUCCESS
 
 --- RESULTS SUMMARY (N=50000000) ---
-            Serial Time: 0.378290
-          Parallel Time: 0.685149
-Optimized Parallel Time: 0.183895
+            Serial Time: 0.243727
+          Parallel Time: 0.141792
+Optimized Parallel Time: 0.138319
 
 
 === Array Size N=100000000, run=1 ===
 Initializing arrays with 100000000 elements each...
-Initialization time: 3.937571 seconds
- Serial Execution time: 0.748794 seconds
+Initialization time: 3.854237 seconds
+ Serial Execution time: 0.484557 seconds
 Starting Parallel Execution with 4 threads...
- Parallel Execution time: 1.324842 seconds
+ Parallel Execution time: 0.279924 seconds
    Verification: SUCCESS! Serial and Parallel results match.
 Starting Parallel Execution (Optimized)...
- Parallel (optimized) time:    0.363978 seconds
+ Parallel (optimized) time:    0.277429 seconds
    Verification (Optimized): SUCCESS
 
 --- RESULTS SUMMARY (N=100000000) ---
-            Serial Time: 0.748794
-          Parallel Time: 1.324842
-Optimized Parallel Time: 0.363978
+            Serial Time: 0.484557
+          Parallel Time: 0.279924
+Optimized Parallel Time: 0.277429
 
 
 === Array Size N=100000000, run=2 ===
 Initializing arrays with 100000000 elements each...
-Initialization time: 3.935271 seconds
- Serial Execution time: 0.750290 seconds
+Initialization time: 3.850097 seconds
+ Serial Execution time: 0.486292 seconds
 Starting Parallel Execution with 4 threads...
- Parallel Execution time: 1.645912 seconds
+ Parallel Execution time: 0.279604 seconds
    Verification: SUCCESS! Serial and Parallel results match.
 Starting Parallel Execution (Optimized)...
- Parallel (optimized) time:    0.360768 seconds
+ Parallel (optimized) time:    0.277484 seconds
    Verification (Optimized): SUCCESS
 
 --- RESULTS SUMMARY (N=100000000) ---
-            Serial Time: 0.750290
-          Parallel Time: 1.645912
-Optimized Parallel Time: 0.360768
+            Serial Time: 0.486292
+          Parallel Time: 0.279604
+Optimized Parallel Time: 0.277484
 
 
 === Array Size N=100000000, run=3 ===
 Initializing arrays with 100000000 elements each...
-Initialization time: 3.953456 seconds
- Serial Execution time: 0.750446 seconds
+Initialization time: 3.857332 seconds
+ Serial Execution time: 0.485562 seconds
 Starting Parallel Execution with 4 threads...
- Parallel Execution time: 1.566129 seconds
+ Parallel Execution time: 0.275695 seconds
    Verification: SUCCESS! Serial and Parallel results match.
 Starting Parallel Execution (Optimized)...
- Parallel (optimized) time:    0.363674 seconds
+ Parallel (optimized) time:    0.277420 seconds
    Verification (Optimized): SUCCESS
 
 --- RESULTS SUMMARY (N=100000000) ---
-            Serial Time: 0.750446
-          Parallel Time: 1.566129
-Optimized Parallel Time: 0.363674
+            Serial Time: 0.485562
+          Parallel Time: 0.275695
+Optimized Parallel Time: 0.277420
 
 

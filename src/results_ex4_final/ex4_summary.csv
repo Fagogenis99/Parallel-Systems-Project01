@@ -1,9 +1,9 @@
 Read_Pct,Lock_Type_ID,Lock_Name,Avg_Time_Sec
-10,1,Global_Mutex,0.531500
-10,2,Global_RW,0.886880
-10,3,Fine_Mutex,0.156193
-10,4,Fine_RW,0.159783
-90,1,Global_Mutex,5.100631
-90,2,Global_RW,3.040104
-90,3,Fine_Mutex,1.292844
-90,4,Fine_RW,1.292586
+10,1,Global_Mutex,0.545693
+10,2,Global_RW,0.863150
+10,3,Fine_Mutex,0.158550
+10,4,Fine_RW,0.162415
+90,1,Global_Mutex,4.884619
+90,2,Global_RW,3.041221
+90,3,Fine_Mutex,1.292403
+90,4,Fine_RW,1.294367
